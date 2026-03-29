@@ -1,0 +1,80 @@
+{
+  "name": "schema-pilot",
+  "version": "0.1.0",
+  "description": "AI-powered migration safety analysis for Prisma + PostgreSQL. Detects dangerous patterns before they hit production.",
+  "keywords": [
+    "prisma",
+    "migration",
+    "postgresql",
+    "database",
+    "safety",
+    "cli",
+    "devtools",
+    "schema",
+    "lint"
+  ],
+  "author": "Ibraheem Bello <ibraheembello@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ibraheembello/schema-pilot.git"
+  },
+  "homepage": "https://github.com/ibraheembello/schema-pilot#readme",
+  "bugs": {
+    "url": "https://github.com/ibraheembello/schema-pilot/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "schema-pilot": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src/ tests/ --ext .ts",
+    "lint:fix": "eslint src/ tests/ --ext .ts --fix",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build",
+    "clean": "rm -rf dist",
+    "schema-pilot": "tsx src/cli/index.ts"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "cosmiconfig": "^9.0.0",
+    "ora": "^8.2.0",
+    "pg-query-emscripten": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@typescript-eslint/eslint-plugin": "^8.24.0",
+    "@typescript-eslint/parser": "^8.24.0",
+    "eslint": "^9.19.0",
+    "eslint-config-prettier": "^10.0.1",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

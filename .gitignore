@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+
+# Local docs (not for repo — only README.md is committed)
+ARCHITECTURE.md
+RESEARCH-*.md
+GLOBAL-*.md
+*.local.md
+
+# pnpm
+.pnpm-debug.log
+
+# Temporary
+tmp/
+temp/
+
+# Manual/local test directories
+manual-test/
+test-fixtures/
+
+# Generated config files (from `schema-pilot init`)
+.schemapilotrc*
+
+# pnpm workspace (not a monorepo)
+pnpm-workspace.yaml
+
+# npm config
+.npmrc
