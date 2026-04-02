@@ -4,7 +4,7 @@
 
 import { resolve } from 'node:path';
 import type { ParsedStatement, RuleContext, MigrationFile } from '../src/types/index.js';
-import { StatementType, AlterTableAction, Severity } from '../src/types/index.js';
+import { StatementType, AlterTableAction } from '../src/types/index.js';
 import { DEFAULT_CONFIG } from '../src/types/index.js';
 
 export const FIXTURES_DIR = resolve(import.meta.dirname, 'fixtures');

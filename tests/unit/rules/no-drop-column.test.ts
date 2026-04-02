@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { noDropColumn } from '../../../src/rules/no-drop-column.rule.js';
 import { statements, makeContext } from '../../helpers.js';
-import { Severity, StatementType } from '../../../src/types/index.js';
+import { Severity } from '../../../src/types/index.js';
 
 describe('no-drop-column', () => {
   const context = makeContext();
