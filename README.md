@@ -1,5 +1,9 @@
 # Schema Pilot
 
+[![npm version](https://img.shields.io/npm/v/schema-pilot.svg)](https://www.npmjs.com/package/schema-pilot)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Node.js CI](https://github.com/ibraheembello/schema-pilot/actions/workflows/ci.yml/badge.svg)](https://github.com/ibraheembello/schema-pilot/actions/workflows/ci.yml)
+
 Migration safety analysis for Prisma + PostgreSQL. Catch dangerous database changes before they reach production.
 
 Schema Pilot reads your Prisma migration SQL files, detects risky patterns (data loss, table locks, missing defaults), and gives you clear, actionable suggestions to fix them.
@@ -218,6 +222,16 @@ if (!report.passed) {
 
 - Node.js 18+
 - Prisma migrations directory with `.sql` files
+
+## Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request on [GitHub](https://github.com/ibraheembello/schema-pilot).
+
+## Links
+
+- [npm package](https://www.npmjs.com/package/schema-pilot)
+- [GitHub repository](https://github.com/ibraheembello/schema-pilot)
+- [Issue tracker](https://github.com/ibraheembello/schema-pilot/issues)
 
 ## License
 
